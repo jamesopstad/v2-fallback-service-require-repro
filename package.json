@@ -1,0 +1,13 @@
+{
+  "name": "v2-fallback-service-cjs-repro",
+  "version": "0.0.0",
+  "description": "Reproduction for V2 fallback service import type bug in workerd",
+  "type": "module",
+  "scripts": {
+    "start": "node fallback-server.mjs",
+    "workerd": "workerd serve config.capnp --experimental"
+  },
+  "dependencies": {
+    "workerd": "1.20260401.1"
+  }
+}
